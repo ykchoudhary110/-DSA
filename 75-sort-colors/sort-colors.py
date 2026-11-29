@@ -16,7 +16,7 @@ if nums[mid]==1 that means it is correctly standing on its own positon so leave 
                 mid+=1
             elif nums[mid]==1:
                 mid+=1
-            else:
+            else:#condition where it checks nums[mid]==2
                 nums[mid], nums[high]= nums[high], nums[mid]
                 high-=1
 
