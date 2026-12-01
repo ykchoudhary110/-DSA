@@ -10,8 +10,8 @@ class Solution:
             return 0
 
         left_deapth = self.maxDepth(root.left)#its recusion calling maxDepth again and again untill it ended by if condtion 
-        right_deapth = self.maxDepth(root.right)
-        return 1+max(left_deapth , right_deapth)
+        right_deapth = self.maxDepth(root.right)#same goes here live above recusion 
+        return 1+max(left_deapth , right_deapth)# at the end the max level is know then jsut return it adn add 1 to it
     
 
         
