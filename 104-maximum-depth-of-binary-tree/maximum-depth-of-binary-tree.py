@@ -6,10 +6,10 @@
 #         self.right = right
 class Solution:
     def maxDepth(self, root: TreeNode | None) -> int:
-        if root is None:
+        if root is None:#says it the root is none then it doesn't add any count further means leaf node or stoping conditon for hte reccursion
             return 0
 
-        left_deapth = self.maxDepth(root.left)
+        left_deapth = self.maxDepth(root.left)#its recusion calling maxDepth again and again untill it ended by if condtion 
         right_deapth = self.maxDepth(root.right)
         return 1+max(left_deapth , right_deapth)
     
