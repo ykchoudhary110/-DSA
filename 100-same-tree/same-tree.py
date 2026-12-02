@@ -10,7 +10,7 @@ class Solution:
             return True
         if p is None or q is None:
             return False
-        if p.val != q.val:
+        if p.val != q.val:#val is used since in class treenode it already specified there
             return False
         left_same = self.isSameTree(p.left, q.left)
         right_same = self.isSameTree(p.right, q.right)
