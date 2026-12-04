@@ -19,7 +19,7 @@ if nums[mid]==1 that means it is correctly standing on its own positon so leave 
             else:#condition where it checks nums[mid]==2
                 nums[mid], nums[high]= nums[high], nums[mid]
                 high-=1
-
+#done
 
         # low = 0
         # mid =0
