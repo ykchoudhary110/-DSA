@@ -11,14 +11,15 @@ if nums[mid]==1 that means it is correctly standing on its own positon so leave 
         high = len(nums)-1
         while mid<=high:
             if nums[mid]==0:
-                nums[low], nums[mid]=nums[mid],nums[low]
-                low+=1
-                mid+=1
+                nums[low], nums[mid]= nums[mid], nums[low]
+                low +=1
+                mid +=1
             elif nums[mid]==1:
                 mid+=1
-            else:#condition where it checks nums[mid]==2
+            else:
                 nums[mid], nums[high]= nums[high], nums[mid]
                 high-=1
+        
 #done
 
         # low = 0
