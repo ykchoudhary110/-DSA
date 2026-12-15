@@ -6,12 +6,15 @@
 #         self.right = right
 class Solution:
 
+
     def maxDepth(self, root: TreeNode | None) -> int:
         if root is None:
             return 0
+        right_deapth =self.maxDepth(root.right)
         left_deapth = self.maxDepth(root.left)
-        right_depth = self.maxDepth(root.right)
-        return 1+max(left_deapth, right_depth)
+        return 1+max(right_deapth, left_deapth)
+    
+        
         # return at the end it keeps on returning answer to the funciton thsu it is changing the value in left_deapth whenever it is called
         # calling fuction calls returns everytime  
 
