@@ -6,6 +6,7 @@ class Solution:
 if nums[mid]==1 that means it is correctly standing on its own positon so leave it as it is and jsut increse mid by 1
 #if mid ==2 that it shodl be last of the list so replace it with the high value and decarese high by 1 since already last is correct mid should remain same as a new swapped element coudl be zero or one so need to be checked agian maybe
         """
+
         left = 0
         mid = 0
         right = len(nums)-1
