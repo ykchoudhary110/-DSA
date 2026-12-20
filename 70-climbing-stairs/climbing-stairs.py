@@ -10,9 +10,6 @@ class Solution:
             dp[i]= dp[i-1]+dp[i-2]
         return dp[n]
 
-
-
-
         # if n<=2:#for n=1 and n=2 the output is always 1 and 2 respectively
         #     return n
         # dp = [0]*(n+1) #create a dp array kind of stuff of n+1 size  
