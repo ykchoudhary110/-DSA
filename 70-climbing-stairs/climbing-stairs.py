@@ -11,7 +11,7 @@ class Solution:
         return dp[n]
 
 
-#i
+#i incresees with i = i-1+ i_2
 
         # if n<=2:#for n=1 and n=2 the output is always 1 and 2 respectively
         #     return n
