@@ -19,9 +19,10 @@ if nums[mid]==1 that means it is correctly standing on its own positon so leave 
             else:
                 nums[mid], nums[right]= nums[right], nums[mid]
                 right-=1
+                #done
       # check condition carefully   
         
-#done
+
 
         # low = 0
         # mid =0
