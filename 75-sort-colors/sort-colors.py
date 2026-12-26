@@ -6,19 +6,20 @@ class Solution:
 if nums[mid]==1 that means it is correctly standing on its own positon so leave it as it is and jsut increse mid by 1
 #if mid ==2 that it shodl be last of the list so replace it with the high value and decarese high by 1 since already last is correct mid should remain same as a new swapped element coudl be zero or one so need to be checked agian maybe
         """
-        left_1= 0
+        left = 0
         mid = 0
         right = len(nums)-1
         while mid<=right:
             if nums[mid]==0:
-                nums[mid], nums[left_1]= nums[left_1], nums[mid]
+                nums[mid], nums[left]=  nums[left],nums[mid]
+                left+=1
                 mid+=1
-                left_1+=1
             elif nums[mid]==1:
                 mid+=1
             else:
                 nums[mid], nums[right]= nums[right], nums[mid]
                 right-=1
+      # check condition carefully   
         
 #done
 
