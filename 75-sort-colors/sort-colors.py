@@ -17,10 +17,11 @@ if nums[mid]==1 that means it is correctly standing on its own positon so leave 
             elif nums[mid]==1:
                 mid+=1
             else:
-                nums[mid], nums[right]= nums[right], nums[mid]
-                right-=1
-           
-                #done#done       
+                nums[right], nums[mid]= nums[mid], nums[right]
+                right-=1 
+        
+      
+                  
       # check condition carefully   
         
 
